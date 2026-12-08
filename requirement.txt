@@ -1,0 +1,22 @@
+# ==========================================
+# Stria - Gesture-Controlled Virtual Classroom
+# Python 3.10 - 3.11 Recommended
+# ==========================================
+
+# --- 1. Computer Vision & Hand Landmark Tracking ---
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+numpy==1.26.4
+
+# --- 2. Operating System & Audio Automation ---
+pyautogui==0.9.54
+pycaw==20240210; sys_platform == 'win32'
+comtypes==1.4.8; sys_platform == 'win32'
+
+# --- 3. Live Student Viewing & QR Code Sharing ---
+flask==3.1.0
+qrcode==8.0
+Pillow==11.0.0
+
+# --- 4. One-Click PDF Handout Generation ---
+fpdf2==2.8.1
